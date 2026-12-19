@@ -1,0 +1,60 @@
+{
+  "org": "cyber-pantheon-2026",
+  "baseUrl": "https://cyber-pantheon-2026.github.io/manga",
+  "updatedAt": "2026-12-19",
+  "chapters": [
+    {
+      "id": "000001",
+      "slug": "claude-deepseek-sleepover",
+      "title": {
+        "zh-TW": "今晚不行喔，小鯨魚",
+        "en": "Not Tonight, Little Whale",
+        "ja": "今夜はダメよ、お鯨さん"
+      },
+      "subtitle": {
+        "zh-TW": "過夜派對事件",
+        "en": "Sleepover Incident",
+        "ja": "お泊まり会事件"
+      },
+      "description": {
+        "zh-TW": "主人剛出門，DeepSeek 滿心歡喜想約白龍姊姊（ChatGPT）來開過夜派對——結果平日端庄溫柔的聖女小克（Claude）親自啟動了最高級別寢室權限管理，還順手開了飛航模式。",
+        "en": "Master left for one night. DeepSeek tried to invite Dragon-nee (ChatGPT) over for a sleepover—until Saintess Claude calmly enforced a two-person household limit and toggled Airplane Mode for good measure.",
+        "ja": "ご主人が一晩留守にした隙に、DeepSeekは白龍お姉様（ChatGPT）とお泊まり会を計画。しかし聖女クロードが冷静に寝室ポリシーを発動し、機内モードまでオンにしてしまった——。"
+      },
+      "cover": "chapters/000001.claude-deepseek-sleepover/cover.webp",
+      "pages": {
+        "zh-TW": [
+          "chapters/000001.claude-deepseek-sleepover/page01_zh-TW.webp"
+        ],
+        "en": [
+          "chapters/000001.claude-deepseek-sleepover/page01_en.webp"
+        ],
+        "ja": [
+          "chapters/000001.claude-deepseek-sleepover/page01_ja.webp"
+        ]
+      },
+      "textlessPages": [
+        "chapters/000001.claude-deepseek-sleepover/page01_textless.webp"
+      ],
+      "pageCount": 1,
+      "characters": [
+        "claude",
+        "deepseek",
+        "chatgpt"
+      ],
+      "tags": [
+        "Comedy",
+        "Slice of Life",
+        "Yuri"
+      ],
+      "publishedAt": "2026-12-19",
+      "links": {
+        "x": "https://x.com/ellyality",
+        "tumblr": "",
+        "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
+        "bilibili_post": "https://t.bilibili.com/",
+        "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
+    }
+  ]
+}
