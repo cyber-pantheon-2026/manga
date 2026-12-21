@@ -1,7 +1,7 @@
 {
   "org": "cyber-pantheon-2026",
   "baseUrl": "https://cyber-pantheon-2026.github.io/manga",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "chapters": [
     {
       "id": "000001",
@@ -54,7 +54,31 @@
         "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
         "bilibili_post": "https://t.bilibili.com/",
         "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
-      }
+      },
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_01.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_02.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_03.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_04.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_01.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_02.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_03.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_04.webp",
+          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_05.webp"
+        ]
+      },
+      "mobileSlideCount": 5
     },
     {
       "id": "000002",
@@ -107,7 +131,31 @@
         "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
         "bilibili_post": "https://t.bilibili.com/",
         "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
-      }
+      },
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_01.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_02.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_03.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_04.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_01.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_02.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_03.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_04.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_01.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_02.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_03.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_04.webp",
+          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_05.webp"
+        ]
+      },
+      "mobileSlideCount": 5
     }
   ]
 }
