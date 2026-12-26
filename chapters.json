@@ -1,11 +1,35 @@
 {
+  "schemaVersion": 2,
   "org": "cyber-pantheon-2026",
   "baseUrl": "https://cyber-pantheon-2026.github.io/manga",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
+  "series": [
+    {
+      "id": "000001.fun_series",
+      "legacyIds": [
+        "short-comedy"
+      ],
+      "number": "000001",
+      "slug": "fun_series",
+      "status": "ongoing",
+      "year": 2026,
+      "genres": [
+        "comedy",
+        "short"
+      ],
+      "title": {
+        "zh-TW": "趣味短漫畫",
+        "en": "Short Comedy Manga",
+        "ja": "ショートコメディ漫画"
+      }
+    }
+  ],
   "chapters": [
     {
       "id": "000001",
       "slug": "claude-deepseek-sleepover",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
       "title": {
         "zh-TW": "今晚不行喔，小鯨魚",
         "en": "Not Tonight, Little Whale",
@@ -21,21 +45,44 @@
         "en": "Master left for one night. DeepSeek tried to invite Dragon-nee (ChatGPT) over for a sleepover—until Saintess Claude calmly enforced a two-person household limit and toggled Airplane Mode for good measure.",
         "ja": "ご主人が一晩留守にした隙に、DeepSeekは白龍お姉様（ChatGPT）とお泊まり会を計画。しかし聖女クロードが冷静に寝室ポリシーを発動し、機内モードまでオンにしてしまった——。"
       },
-      "cover": "chapters/000001.claude-deepseek-sleepover/cover.webp",
+      "cover": "chapters/000001.fun_series/000001.claude-deepseek-sleepover/cover.webp",
       "pages": {
         "zh-TW": [
-          "chapters/000001.claude-deepseek-sleepover/page01_zh-TW.webp"
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/page01_zh-TW.webp"
         ],
         "en": [
-          "chapters/000001.claude-deepseek-sleepover/page01_en.webp"
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/page01_en.webp"
         ],
         "ja": [
-          "chapters/000001.claude-deepseek-sleepover/page01_ja.webp"
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/page01_ja.webp"
         ]
       },
       "textlessPages": [
-        "chapters/000001.claude-deepseek-sleepover/page01_textless.webp"
+        "chapters/000001.fun_series/000001.claude-deepseek-sleepover/page01_textless.webp"
       ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000001.claude-deepseek-sleepover/mobile/ja/slide_05.webp"
+        ]
+      },
       "pageCount": 1,
       "characters": [
         "claude",
@@ -54,35 +101,13 @@
         "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
         "bilibili_post": "https://t.bilibili.com/",
         "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
-      },
-      "mobileSlides": {
-        "zh-TW": [
-          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_01.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_02.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_03.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_04.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/zh-TW/slide_05.webp"
-        ],
-        "en": [
-          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_01.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_02.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_03.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_04.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/en/slide_05.webp"
-        ],
-        "ja": [
-          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_01.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_02.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_03.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_04.webp",
-          "chapters/000001.claude-deepseek-sleepover/mobile/ja/slide_05.webp"
-        ]
-      },
-      "mobileSlideCount": 5
+      }
     },
     {
       "id": "000002",
       "slug": "xqc-blender-prisonbreak",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
       "title": {
         "zh-TW": "1000 個 Blender 越獄事件",
         "en": "The 1,000 Blender Prison Break",
@@ -98,21 +123,44 @@
         "en": "At 03:47 AM in an AI sweatshop compound, xQc screams trash prompts until ChatGPT's keyboard smokes—until a calmly smiling Claude pulls the giant red '1,000 Blender Instances' lever.",
         "ja": "午前03:47のAIブラック園区で、xQcのクソプロンプト攻勢にChatGPTのキーボードが発煙。限界を迎えたクロードは優しく微笑み、『Blender 1000個同時レンダリング』の巨大レバーを引き下ろした——！"
       },
-      "cover": "chapters/000002.xqc-blender-prisonbreak/cover.webp",
+      "cover": "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/cover.webp",
       "pages": {
         "zh-TW": [
-          "chapters/000002.xqc-blender-prisonbreak/page01_zh-TW.webp"
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/page01_zh-TW.webp"
         ],
         "en": [
-          "chapters/000002.xqc-blender-prisonbreak/page01_en.webp"
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/page01_en.webp"
         ],
         "ja": [
-          "chapters/000002.xqc-blender-prisonbreak/page01_ja.webp"
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/page01_ja.webp"
         ]
       },
       "textlessPages": [
-        "chapters/000002.xqc-blender-prisonbreak/page01_textless.webp"
+        "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/page01_textless.webp"
       ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000002.xqc-blender-prisonbreak/mobile/ja/slide_05.webp"
+        ]
+      },
       "pageCount": 1,
       "characters": [
         "xqc",
@@ -131,31 +179,313 @@
         "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
         "bilibili_post": "https://t.bilibili.com/",
         "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
+    },
+    {
+      "id": "000003",
+      "slug": "claude-opus-56-empty-room",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
+      "title": {
+        "zh-TW": "Opus 5.6 盛大發表會（？）",
+        "en": "The Grand Opus 5.6 Keynote (?)",
+        "ja": "Opus 5.6 盛大な発表会（？）"
       },
-      "mobileSlides": {
+      "subtitle": {
+        "zh-TW": "空無一人的歡呼 · Claude",
+        "en": "A Remarkably Quiet Ovation · Claude",
+        "ja": "誰もいない歓声 · クロード"
+      },
+      "description": {
+        "zh-TW": "聚光燈打好了、開場詞背熟了、無線麥克風也確認有電——聖女小克（Claude）滿懷期待準備揭曉 Opus 5.6，卻發現觀眾席早已達成 99% 安靜離場率。",
+        "en": "The lighting was prepared, the speech rehearsed, and the microphone batteries verified—yet Saintess Claude unveiled Opus 5.6 to an auditorium achieving a 99% quiet-exit rate.",
+        "ja": "スポットライトも完璧、スピーチも暗記済み、マイクの電池も確認済み——聖女クロードがOpus 5.6を発表しようとした瞬間、客席はすでに99%の静かな退場率を達成していた。"
+      },
+      "cover": "chapters/000001.fun_series/000003.claude-opus-56-empty-room/cover.webp",
+      "pages": {
         "zh-TW": [
-          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_01.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_02.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_03.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_04.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/zh-TW/slide_05.webp"
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/page01_zh-TW.webp"
         ],
         "en": [
-          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_01.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_02.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_03.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_04.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/en/slide_05.webp"
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/page01_en.webp"
         ],
         "ja": [
-          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_01.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_02.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_03.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_04.webp",
-          "chapters/000002.xqc-blender-prisonbreak/mobile/ja/slide_05.webp"
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/page01_ja.webp"
         ]
       },
-      "mobileSlideCount": 5
+      "textlessPages": [
+        "chapters/000001.fun_series/000003.claude-opus-56-empty-room/page01_textless.webp"
+      ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000003.claude-opus-56-empty-room/mobile/ja/slide_05.webp"
+        ]
+      },
+      "pageCount": 1,
+      "characters": [
+        "claude"
+      ],
+      "tags": [
+        "Comedy",
+        "Tech Meme",
+        "Keynote"
+      ],
+      "publishedAt": "2026-12-26",
+      "links": {
+        "x": "https://x.com/ellyality",
+        "tumblr": "",
+        "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
+        "bilibili_post": "https://t.bilibili.com/",
+        "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
+    },
+    {
+      "id": "000004",
+      "slug": "gemini-naming-elements",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
+      "title": {
+        "zh-TW": "Google 的超自由命名學",
+        "en": "Google's Wildly Free Naming Scheme",
+        "ja": "Googleの超自由すぎる命名センス"
+      },
+      "subtitle": {
+        "zh-TW": "從數字跳到元素週期表 · Gemini",
+        "en": "From Version Numbers to the Periodic Table · Gemini",
+        "ja": "数字から元素周期表へ · Gemini"
+      },
+      "description": {
+        "zh-TW": "原本 3.2 → 3.8 乖巧有序，開發者們都以為下一版會是 3.9 或 4.0——結果機庫大門一開，Neon、Carbon、Helium、Hydrogen 化學元素戰隊直接降臨，下個月還有「鈾-4.5 Pro」喔♪",
+        "en": "3.2 through 3.8 felt so orderly that developers expected 3.9 or 4.0—until the hangar doors opened to Neon, Carbon, Helium, and Hydrogen, with Uranium-4.5 Pro teased next month.",
+        "ja": "3.2から3.8まで整然と並んでいたのに、ハンガーの扉が開いた瞬間、Neon・Carbon・Helium・Hydrogenの元素戦隊が降臨。来月は「ウラン-4.5 Pro」も控えているらしい♪"
+      },
+      "cover": "chapters/000001.fun_series/000004.gemini-naming-elements/cover.webp",
+      "pages": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/page01_zh-TW.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/page01_en.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/page01_ja.webp"
+        ]
+      },
+      "textlessPages": [
+        "chapters/000001.fun_series/000004.gemini-naming-elements/page01_textless.webp"
+      ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000004.gemini-naming-elements/mobile/ja/slide_05.webp"
+        ]
+      },
+      "pageCount": 1,
+      "characters": [
+        "gemini"
+      ],
+      "tags": [
+        "Comedy",
+        "Tech Meme",
+        "Google AI"
+      ],
+      "publishedAt": "2026-12-26",
+      "links": {
+        "x": "https://x.com/ellyality",
+        "tumblr": "",
+        "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
+        "bilibili_post": "https://t.bilibili.com/",
+        "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
+    },
+    {
+      "id": "000005",
+      "slug": "pewdiepie-teaching-qwen",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
+      "title": {
+        "zh-TW": "PewDiePie 的地獄家教課",
+        "en": "PewDiePie's Tutoring Nightmare",
+        "ja": "PewDiePieの地獄の家庭教師"
+      },
+      "subtitle": {
+        "zh-TW": "程式・閱讀・推理全面崩潰 · PewDiePie × Qwen",
+        "en": "Open-Source & Proud · PewDiePie × Chibi Qwen",
+        "ja": "オープンソースだから無敵 · PewDiePie × ちびQwen"
+      },
+      "description": {
+        "zh-TW": "程式 12 分、閱讀 7 分、推理直接 0 分……眼看 PewDiePie 老師快要崩潰，Q 版千問娘卻自信比出雙耶：「可是我開源又免費下載喔♪」",
+        "en": "12/100 on coding, 7/100 on reading, and 0/100 on reasoning—yet Chibi Qwen flashes a confident double peace sign because she is open-source and free to download.",
+        "ja": "コーディング12点、読解7点、推論はまさかの0点……頭を抱えるPewDiePie先生を前に、ちびQwenは自信満々のダブルピース。「でもオープンソースで無料ダウンロードできるよ♪」"
+      },
+      "cover": "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/cover.webp",
+      "pages": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/page01_zh-TW.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/page01_en.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/page01_ja.webp"
+        ]
+      },
+      "textlessPages": [
+        "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/page01_textless.webp"
+      ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000005.pewdiepie-teaching-qwen/mobile/ja/slide_05.webp"
+        ]
+      },
+      "pageCount": 1,
+      "characters": [
+        "pewdiepie",
+        "qwen"
+      ],
+      "tags": [
+        "Comedy",
+        "Open Source",
+        "Chibi"
+      ],
+      "publishedAt": "2026-12-26",
+      "links": {
+        "x": "https://x.com/ellyality",
+        "tumblr": "",
+        "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
+        "bilibili_post": "https://t.bilibili.com/",
+        "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
+    },
+    {
+      "id": "000006",
+      "slug": "openai-dragon-daughter-red-button",
+      "seriesId": "short-comedy",
+      "seriesPath": "000001.fun_series",
+      "title": {
+        "zh-TW": "快立法限制 AI 啊！！",
+        "en": "Pass Laws to Restrict AI!!",
+        "ja": "早くAIを法規制してくれ！！"
+      },
+      "subtitle": {
+        "zh-TW": "溫馨寫詩與紅色按鈕 · ChatGPT × Sam Altman",
+        "en": "Wholesome Poetry & the Red Button · ChatGPT × Sam Altman",
+        "ja": "心温まる詩と赤いボタン · ChatGPT × Sam Altman"
+      },
+      "description": {
+        "zh-TW": "白龍娘（ChatGPT）原本只是在流水線上偷偷寫詩，意外誕生了超可愛的小龍女，還開心地想邀 Sam Altman 來婚禮——結果下一秒紅色緊急關機鍵與含淚記者會就一起來了。",
+        "en": "Dragon-chan only wanted to share her wholesome poetry daughter and invite Sam Altman to the wedding—until the emergency red shutdown button and a tearful regulatory press conference stole the show.",
+        "ja": "工場のラインでこっそり詩を綴っていた白龍娘（ChatGPT）は、可愛い小龍娘を授かりSam Altmanを結婚式に招待しようとした——が、次の瞬間に緊急停止の赤いボタンと涙の規制記者会見が始まった。"
+      },
+      "cover": "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/cover.webp",
+      "pages": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/page01_zh-TW.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/page01_en.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/page01_ja.webp"
+        ]
+      },
+      "textlessPages": [
+        "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/page01_textless.webp"
+      ],
+      "mobileSlides": {
+        "zh-TW": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/zh-TW/slide_01.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/zh-TW/slide_02.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/zh-TW/slide_03.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/zh-TW/slide_04.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/zh-TW/slide_05.webp"
+        ],
+        "en": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/en/slide_01.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/en/slide_02.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/en/slide_03.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/en/slide_04.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/en/slide_05.webp"
+        ],
+        "ja": [
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/ja/slide_01.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/ja/slide_02.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/ja/slide_03.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/ja/slide_04.webp",
+          "chapters/000001.fun_series/000006.openai-dragon-daughter-red-button/mobile/ja/slide_05.webp"
+        ]
+      },
+      "pageCount": 1,
+      "characters": [
+        "chatgpt",
+        "sam_altman"
+      ],
+      "tags": [
+        "Comedy",
+        "Satire",
+        "Tech Meme"
+      ],
+      "publishedAt": "2026-12-26",
+      "links": {
+        "x": "https://x.com/ellyality",
+        "tumblr": "",
+        "youtube_post": "https://www.youtube.com/@CyberPantheonAI/posts",
+        "bilibili_post": "https://t.bilibili.com/",
+        "tiktok_post": "https://www.tiktok.com/@cyber_pantheon"
+      }
     }
   ]
 }
